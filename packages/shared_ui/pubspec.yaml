@@ -1,0 +1,19 @@
+name: shared_ui
+description: Core reusable UI components leveraging the design system.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  app_core: ^0.1.0
+  design_system: ^0.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
